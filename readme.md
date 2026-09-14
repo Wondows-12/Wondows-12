@@ -22,7 +22,7 @@ TO THOSE WHO I ALREADY HELPED, TURN OFF:
 * Crostini GPU support
 
 THEN GO TO THIS: chrome://settings/performance AND SCROLL DOWN AND FIND:            
-Override CPU performance tier
+Override CPU performance tier                                                        
 Manually set the CPU performance tier reported to websites
 
 CPU: Intel(R) N100 (4 cores)
