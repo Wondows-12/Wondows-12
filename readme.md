@@ -12,7 +12,7 @@ GO TO chrome://flags AND TURN ON THESE SETTINGS ONLY. I REPEAT, ONLY TURN ON THE
 * GPU rasterization
 * Enable Zero-Copy Video Capture
 * Zero-Copy rasterizer
-* Scheduler Configuration
+* Scheduler Configuration (to Enable Hyper-Threading)
 * Parallel downloading
 * Prerendering
 
