@@ -2,7 +2,7 @@ All of my Wondows files all packed here! From my first ever Windows 10 to now's 
 REPORT ANY BUGS: https://docs.google.com/document/d/1bv6SpWt0Rp9KDJGdUNmfz96A43iBz2riWQGhtyF65Dw/edit?tab=t.0          
 WISH TO REQUEST A GAME?: https://docs.google.com/document/d/16Ank-5wlsFyH5OiC0CepTfv6lRQIzxL6q0EzRlhS13g/edit?tab=t.0
 
-OVERCLOCKING GUIDE:
+OVERCLOCKING GUIDE:                                                  
 GO TO chrome://flags AND TURN ON THESE SETTINGS ONLY. I REPEAT, ONLY TURN ON THESE SETTINGS. ONCE DONE, CLICK RESTART AT THE BOTTOM OF THE chrome://flags WINDOW, THEN LET IT RESTART; IT MAY TAKE A WHILE. BE WARNED, YOUR BATTERY MAY DRAIN FASTER:
 * Override Software rendering list
 * Smooth Scrolling
