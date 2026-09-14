@@ -21,7 +21,7 @@ TO THOSE WHO I ALREADY HELPED, TURN OFF:
 * Experimental QUIC protocol
 * Crostini GPU support
 
-THEN GO TO THIS: chrome://settings/performance AND SCROLL DOWN AND FIND:
+THEN GO TO THIS: chrome://settings/performance AND SCROLL DOWN AND FIND:            
 Override CPU performance tier
 Manually set the CPU performance tier reported to websites
 
